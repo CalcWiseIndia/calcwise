@@ -1,4 +1,4 @@
-# CalcWise 🇮🇳
+# CalcWise
 
 ### Smarter financial decisions start with clarity.
 
