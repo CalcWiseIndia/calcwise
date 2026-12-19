@@ -40,7 +40,7 @@ CalcWise provides practical calculators designed around the financial needs of i
 - [SIP Calculator](https://calcwise.co.in/sip-calculator-india/) — Estimate systematic investment plan returns.
 - [Step-Up SIP Calculator](https://calcwise.co.in/step-up-sip-calculator/) — Explore the impact of increasing SIP contributions.
 - [Lumpsum Calculator](https://calcwise.co.in/lumpsum-calculator/) — Estimate one-time investment growth.
-- [SWP Calculator](https://calcwise.co.in/swp-calculator/) — Explore systematic withdrawal scenarios.
+- [SWP Calculator](https://calcwise.co.in/swp-calculator-india/) — Explore systematic withdrawal scenarios.
 - [Retirement Planning Calculator](https://calcwise.co.in/retirement-planning-calculator/) — Estimate retirement savings requirements.
 - [FD Calculator](https://calcwise.co.in/fd-calculator/) — Estimate fixed deposit maturity.
 - [PPF Calculator](https://calcwise.co.in/ppf-calculator/) — Project Public Provident Fund savings.
